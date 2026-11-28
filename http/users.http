@@ -1,0 +1,91 @@
+@baseUrl = http://127.0.0.1:8000/api/users
+
+### Create User
+POST http://127.0.0.1:8000/api/users
+Content-Type: application/json
+Accept: application/json
+
+{
+    "name": "Palash",
+    "email": "Palash@example.com",
+    "username": "palash",
+    "password": "Palash1911@example.com",
+    "password_confirmation": "Palash1911@example.com",
+    "phone": "9876543210",
+    "address": "Howrah",
+    "bio": "Software Developer",
+    "type": "superadmin",
+    "status": "active"
+}
+
+
+
+
+### Create User-2
+POST http://127.0.0.1:8000/api/users
+Content-Type: application/json
+Accept: application/json
+
+{
+    "name": "UMA KAYAL",
+    "email": "Umakaya1@yahoo.com",
+    "username": "umakayal",
+    "password": "Umakaya1@yahoo.com",
+    "password_confirmation": "Umakaya1@yahoo.com",
+    "phone": "9123807185",
+    "address": "Howrah",
+    "bio": "Software Maintaince Engineer",
+    "type": "admin",
+    "status": "active"
+}
+
+
+
+### Create User-3
+POST http://127.0.0.1:8000/api/users
+Content-Type: application/json
+Accept: application/json
+
+{
+    "name": "RAJASHREE KAYAL",
+    "email": "rk@yahoo.com",
+    "username": "rajarhreekayal",
+    "password": "Rajarhreekaya1@yahoo.com",
+    "password_confirmation": "Rajarhreekaya1@yahoo.com",
+    "phone": "9239324461",
+    "address": "Howrah",
+    "bio": "RAJASHREE KAYAL is the top Designer on this team ",
+    "type": "designer",
+    "status": "active"
+}
+
+### Create User
+POST http://127.0.0.1:8000/api/users
+Content-Type: application/json
+Accept: application/json
+
+{
+    "name": "Shankar Kayal",
+    "email": "Shankar@example.com",
+    "username": "shankar",
+    "password": "Shankr1942@example.com",
+    "password_confirmation": "Shankr1942@example.com",
+    // "picture": "managementSystems/public/back/src/assets/img/user1-128x128.jpg",
+    "phone": "8282876571",
+    "address": "Howrah",
+    "bio": "He is the Best Customer",
+    "type": "customer",
+    "status": "active"
+}
+
+
+
+### Get All Users
+GET {{baseUrl}}
+Accept: application/json
+
+
+
+### Get All Users
+GET http://127.0.0.1:8000/api/users
+Accept: application/json
